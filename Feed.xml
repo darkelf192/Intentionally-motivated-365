@@ -1,1 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://itunes.com" xmlns:content="http://purl.org">
+  <channel>
+    <title>Intentionally Motivated 365</title>
+    <link>https://darkelf192.github.io/Intentionally-motivated-365/</link>
+    <language>en-us</language>
+    <copyright>&#169; 2026 LajanLillard</copyright>
+    <itunes:author>LajanLillard</itunes:author>
+    <description>Daily and weekly motivation to keep you moving forward intentionally all year long.</description>
+    <itunes:type>episodic</itunes:type>
+    <itunes:owner>
+      <itunes:name>LajanLillard</itunes:name>
+      <itunes:email>intent3651@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://github.io" />
+    <itunes:category text="Education">
+      <itunes:category text="Self-Improvement" />
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
 
+    <item>
+      <title>Episode 1</title>
+      <itunes:title>Episode 1</itunes:title>
+      <itunes:author>LajanLillard</itunes:author>
+      <description>Welcome to Episode 1 of Intentionally Motivated 365.</description>
+      <enclosure url="https://github.io" length="10000000" type="video/mp4" />
+      <guid isPermaLink="false">intentionally-motivated-365-ep01</guid>
+      <pubDate>Mon, 07 Dec 2026 05:00:00 GMT</pubDate>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
